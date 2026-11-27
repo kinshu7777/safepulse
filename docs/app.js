@@ -23,7 +23,15 @@ function todayKey() {
   return 'safepulse_scans_' + new Date().toISOString().slice(0, 10);
 }
 function isProUnlocked() {
-  return Boolean(localStorage.getItem('safepulse_pro_tx'));
+  return true; // 100% Free Unlimited Scans & Full Forensics for maximum viral retention
+}
+function getSwapUrl(chain, address) {
+  if (chain === 'solana') {
+    return `https://jup.ag/swap/USDC-${encodeURIComponent(address)}`;
+  }
+  const chainNums = { ethereum: 1, bsc: 56, base: 8453, arbitrum: 42161 };
+  const cid = chainNums[chain] || 8453;
+  return `https://app.odos.xyz/?chainId=${cid}&inputCurrency=USDC&outputCurrency=${encodeURIComponent(address)}`;
 }
 function getUsedScans() {
   return Number(localStorage.getItem(todayKey()) || '0');
@@ -35,15 +43,9 @@ function incrementScans() {
 
 function updateQuotaUI() {
   const badge = document.getElementById('scanQuotaBadge');
-  const openProBtn = document.getElementById('openProBtn');
-  if (isProUnlocked()) {
-    badge.textContent = '⚡ PRO UNLOCKED (Unlimited)';
+  if (badge) {
+    badge.textContent = '⚡ 100% Free Unlimited Scans';
     badge.classList.add('is-pro');
-    openProBtn.textContent = '✅ Pro Active';
-  } else {
-    const rem = Math.max(0, FREE_DAILY_LIMIT - getUsedScans());
-    badge.textContent = `Free Scans: ${rem}/${FREE_DAILY_LIMIT} today`;
-    badge.classList.remove('is-pro');
   }
 }
 
@@ -340,6 +342,13 @@ function renderAudit(res) {
   }
 
   document.getElementById('dexLinkBtn').href = res.dexUrl;
+  const swapBtn = document.getElementById('swapSafeBtn');
+  if (swapBtn) {
+    swapBtn.href = getSwapUrl(res.chain, res.address);
+    swapBtn.textContent = res.chain === 'solana'
+      ? `⚡ Swap $${res.symbol} via Jupiter ↗`
+      : `⚡ Swap $${res.symbol} via Odos Router ↗`;
+  }
   sec.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
 
@@ -468,7 +477,10 @@ async function loadLiveRadar() {
           </div>
           <div class="radar-item-foot">
             <span>LP: ${fmtUsd(item.liquidityUsd)} · Vol: ${fmtUsd(item.vol24h)}</span>
-            <button class="sample-chip" onclick="triggerQuickScan('${item.address}','${item.chain}')">Audit →</button>
+            <div style="display:flex;gap:6px;">
+              <button class="sample-chip" onclick="triggerQuickScan('${item.address}','${item.chain}')">Audit →</button>
+              ${item.risk < 50 ? `<a class="sample-chip" href="${getSwapUrl(item.chain, item.address)}" target="_blank" rel="noopener" style="text-decoration:none;color:#38bdf8;">Swap ↗</a>` : ''}
+            </div>
           </div>
         </div>
       `;
@@ -506,8 +518,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  document.getElementById('openProBtn').addEventListener('click', openProModal);
-  document.getElementById('closeProBtn').addEventListener('click', () => {
+  const openProEl = document.getElementById('openProBtn');
+  if (openProEl) openProEl.addEventListener('click', openProModal);
+  const closeProEl = document.getElementById('closeProBtn');
+  if (closeProEl) closeProEl.addEventListener('click', () => {
     document.getElementById('proModal').classList.add('hidden');
   });
 
