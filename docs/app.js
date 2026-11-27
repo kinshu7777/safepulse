@@ -137,14 +137,16 @@ async function auditSolanaToken(mint, pair) {
     flags.push({ level: 'warn', icon: 'ℹ️', text: 'Token-2022 program detected with no transfer-hook or permanent-delegate trap.' });
   }
 
-  if (top10Pct > 65) {
-    risk += 20;
-    flags.push({ level: 'bad', icon: '🐋', text: `Extreme whale/insider concentration: Top 10 token accounts hold ${top10Pct.toFixed(1)}% of total supply.` });
-  } else if (top10Pct > 35) {
-    risk += 10;
-    flags.push({ level: 'warn', icon: '🐋', text: `Moderate holder concentration: Top 10 token accounts hold ${top10Pct.toFixed(1)}% of supply (Top #1: ${top1Pct.toFixed(1)}%).` });
-  } else {
-    flags.push({ level: 'good', icon: '✅', text: `Healthy distribution: Top 10 accounts hold ${top10Pct.toFixed(1)}% of supply.` });
+  if (holders.length > 0) {
+    if (top10Pct > 65) {
+      risk += 20;
+      flags.push({ level: 'bad', icon: '🐋', text: `Extreme whale/insider concentration: Top 10 token accounts hold ${top10Pct.toFixed(1)}% of total supply.` });
+    } else if (top10Pct > 35) {
+      risk += 10;
+      flags.push({ level: 'warn', icon: '🐋', text: `Moderate holder concentration: Top 10 token accounts hold ${top10Pct.toFixed(1)}% of supply (Top #1: ${top1Pct.toFixed(1)}%).` });
+    } else {
+      flags.push({ level: 'good', icon: '✅', text: `Healthy distribution: Top 10 accounts hold ${top10Pct.toFixed(1)}% of supply.` });
+    }
   }
 
   const liqUsd = Number(pair?.liquidity?.usd || 0);
