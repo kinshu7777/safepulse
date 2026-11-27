@@ -1,0 +1,28 @@
+{
+  "name": "safepulse-mcp",
+  "version": "1.0.0",
+  "description": "SafePulse AI — Autonomous Multi-Chain Token & Smart-Contract Risk Scanner + Zero-Dependency MCP Server",
+  "type": "module",
+  "bin": {
+    "safepulse": "./mcp-server/index.mjs"
+  },
+  "scripts": {
+    "radar": "node scripts/radar_worker.mjs",
+    "mcp": "node mcp-server/index.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "solana",
+    "base",
+    "ethereum",
+    "defi-security",
+    "rug-scanner",
+    "ai-agent"
+  ],
+  "author": "kinshu7777",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

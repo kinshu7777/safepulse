@@ -1,0 +1,30 @@
+name: Autonomous 30m SafePulse Threat Radar
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/radar_worker.mjs'
+
+permissions:
+  contents: write
+
+jobs:
+  scan-trending:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run Autonomous Multi-Chain Threat Radar
+        run: node scripts/radar_worker.mjs
+      - name: Commit & Publish Updated Radar Snapshot
+        run: |
+          git config user.name "SafePulse Autonomous Bot"
+          git config user.email "bot@safepulse.ai"
+          git add docs/live_radar.json
+          git diff --staged --quiet || (git commit -m "chore(radar): autonomous 30m threat snapshot [skip ci]" && git push)

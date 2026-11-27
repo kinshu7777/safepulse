@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafePulse AI — Autonomous Multi-Chain Token & Smart-Contract Risk Intelligence</title>
+  <meta name="description" content="Real-time autonomous token & contract risk scanner across Solana, Base, Ethereum, BSC, and Arbitrum. Detect mint/freeze authorities, upgradeable proxies, whale traps, and honeypots in 3 seconds." />
+  <meta property="og:title" content="SafePulse AI — Multi-Chain Token & Contract Risk Scanner" />
+  <meta property="og:description" content="Audit any Solana or EVM token in 3 seconds: Mint/Freeze authorities, EIP-1967 proxy admin slots, bytecode traps, and top-10 insider concentration." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="./" class="brand">
+        <span class="brand-icon">🛡️</span>
+        <span class="brand-text">SafePulse<span class="brand-accent">.AI</span></span>
+        <span class="live-pill"><span class="pulse-dot"></span>24/7 AUTONOMOUS RADAR</span>
+      </a>
+      <nav class="nav-actions">
+        <span id="scanQuotaBadge" class="quota-badge">Free Scans: 3/3 today</span>
+        <a href="#radarSection" class="nav-link">Live Threat Feed</a>
+        <a href="#mcpSection" class="nav-link">Agent MCP</a>
+        <button id="openProBtn" class="btn btn-pro">⚡ Unlock Pro ($4.99 USDC)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO & INSTANT SCANNER -->
+    <section class="hero">
+      <div class="hero-badge">LIVE RPC + BYTECODE + GOPLUS FORENSICS · SOLANA · BASE · ETH · BSC · ARB</div>
+      <h1>Catch Rug Pulls, Hidden Admin Keys &amp; Insider Traps <span class="gradient-text">Before You Swap.</span></h1>
+      <p class="hero-sub">
+        SafePulse queries live Solana &amp; EVM RPC state—verifying SPL mint/freeze authorities, EIP-1967 upgradeable proxy slots, bytecode blacklist selectors, liquidity depth, and top-10 whale concentration in under 3 seconds.
+      </p>
+
+      <div class="scanner-box">
+        <div class="scanner-input-row">
+          <select id="chainSelect" class="chain-select" aria-label="Chain">
+            <option value="auto">Auto-Detect</option>
+            <option value="solana">Solana</option>
+            <option value="base">Base</option>
+            <option value="ethereum">Ethereum</option>
+            <option value="bsc">BNB Chain</option>
+            <option value="arbitrum">Arbitrum</option>
+          </select>
+          <input
+            id="addressInput"
+            type="text"
+            class="address-input"
+            placeholder="Paste any Solana mint or 0x contract address (e.g. 6p6xgHyF7... or 0x833589...)"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button id="scanBtn" class="btn btn-primary">Run Live Audit →</button>
+        </div>
+        <div class="quick-samples">
+          <span>Try live preset:</span>
+          <button class="sample-chip" data-addr="6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN" data-chain="solana">$TRUMP (Solana)</button>
+          <button class="sample-chip" data-addr="0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913" data-chain="base">USDC (Base Proxy)</button>
+          <button class="sample-chip" data-addr="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263" data-chain="solana">$BONK (Solana)</button>
+        </div>
+      </div>
+
+      <div id="scanError" class="alert-error hidden"></div>
+    </section>
+
+    <!-- LIVE SCAN RESULT PANEL -->
+    <section id="resultSection" class="result-section hidden">
+      <div class="result-card">
+        <div class="result-header">
+          <div>
+            <div class="token-meta-row">
+              <span id="resChainBadge" class="chain-tag">SOLANA</span>
+              <h2 id="resTokenTitle">Token Name (SYMBOL)</h2>
+              <span id="resVerdictBadge" class="verdict-badge">LOW RISK</span>
+            </div>
+            <p id="resAddressLine" class="mono muted-addr"></p>
+          </div>
+          <div class="score-dial-wrap">
+            <div id="resScoreCircle" class="score-circle">
+              <span id="resScoreNum">15</span>
+              <small>/100 RISK</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="metrics-grid" id="resMetricsGrid"></div>
+
+        <div class="result-columns">
+          <div class="flags-panel">
+            <h3>🔍 On-Chain Security Checks</h3>
+            <ul id="resFlagsList" class="flags-list"></ul>
+          </div>
+
+          <div class="forensics-panel">
+            <div class="panel-title-row">
+              <h3>🐋 Top-10 Holder &amp; Bytecode Forensics</h3>
+              <span id="proBadgeInline" class="pro-pill">PRO</span>
+            </div>
+            <div id="forensicsContent"></div>
+          </div>
+        </div>
+
+        <div class="result-actions">
+          <button id="shareXBtn" class="btn btn-secondary">🐦 Post Risk Scorecard on X</button>
+          <button id="downloadReportBtn" class="btn btn-outline">📄 Export Markdown Audit Dossier (Pro)</button>
+          <a id="dexLinkBtn" href="#" target="_blank" rel="noopener" class="btn btn-ghost">View on DexScreener ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 24/7 AUTONOMOUS CLOUD THREAT RADAR -->
+    <section id="radarSection" class="radar-section">
+      <div class="section-head">
+        <div>
+          <h2>📡 Live Autonomous Trending Token Radar</h2>
+          <p class="section-sub">
+            Updated automatically every 30 minutes by our autonomous cloud worker scanning newly boosted DexScreener tokens across Solana &amp; EVM chains.
+          </p>
+        </div>
+        <div class="radar-stats" id="radarStatsBar">
+          <span class="stat-pill" id="radarUpdatedAt">Syncing live feed...</span>
+          <span class="stat-pill stat-danger" id="radarTrapsCount">0 High-Risk Flagged</span>
+        </div>
+      </div>
+
+      <div id="radarGrid" class="radar-grid">
+        <div class="skeleton-card">Loading live autonomous radar...</div>
+      </div>
+    </section>
+
+    <!-- AGENT MCP & DEVELOPER INTEGRATION -->
+    <section id="mcpSection" class="mcp-section">
+      <div class="mcp-card">
+        <div class="mcp-copy">
+          <span class="hero-badge">FOR AI TRADING AGENTS &amp; CURSOR / CLAUDE / ANTIGRAVITY</span>
+          <h2>Plug SafePulse Into Your Autonomous Agent via MCP</h2>
+          <p>
+            Prevent your AI trading bot from buying honeypots, mintable rugs, or unrenounced proxy traps. Run our open-source Model Context Protocol server locally or query the live JSON radar feed directly.
+          </p>
+          <div class="mcp-features">
+            <span>✅ <code>scan_token_risk</code></span>
+            <span>✅ <code>get_live_rug_radar</code></span>
+            <span>✅ Zero API Key Required</span>
+          </div>
+        </div>
+        <pre class="code-block"><code>{
+  "mcpServers": {
+    "safepulse": {
+      "command": "npx",
+      "args": ["-y", "github:kinshu7777/safepulse"]
+    }
+  }
+}</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <!-- ON-CHAIN PRO UNLOCK MODAL ($4.99 USDC BASE OR SOLANA) -->
+  <div id="proModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <button id="closeProBtn" class="modal-close" aria-label="Close">✕</button>
+      <div class="hero-badge">INSTANT ON-CHAIN VERIFICATION · NO ACCOUNT SIGNUP</div>
+      <h2>⚡ Unlock SafePulse Pro Lifetime Pass — <span class="gradient-text">$4.99 USDC</span></h2>
+      <p class="modal-sub">
+        One-time on-chain payment unlocks <strong>unlimited daily scans</strong>, <strong>exact top-10 insider holder wallets</strong>, <strong>EVM proxy/admin slot forensics</strong>, and <strong>1-click Markdown security dossiers</strong> forever on this browser.
+      </p>
+
+      <div class="pay-tabs">
+        <button class="pay-tab active" data-rail="base">Base Mainnet ($4.99 USDC)</button>
+        <button class="pay-tab" data-rail="solana">Solana Mainnet ($4.99 USDC)</button>
+      </div>
+
+      <div id="payBasePane" class="pay-pane">
+        <button id="oneClickBasePayBtn" class="btn btn-primary btn-full">
+          🦊 1-Click Pay 4.99 USDC with Browser Wallet (Base)
+        </button>
+        <div class="divider-or"><span>OR SEND DIRECTLY &amp; PASTE TX HASH</span></div>
+        <div class="wallet-box">
+          <label>Send <strong>4.99 USDC</strong> on <strong>Base Mainnet</strong> to:</label>
+          <div class="copy-row">
+            <code id="baseDestAddr">0x0A96Fe63357c83640445Fd1Ee9d210B334b94052</code>
+            <button class="btn-copy" data-copy="0x0A96Fe63357c83640445Fd1Ee9d210B334b94052">Copy</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="paySolanaPane" class="pay-pane hidden">
+        <div class="wallet-box">
+          <label>Send <strong>4.99 USDC</strong> (or <strong>0.04 SOL</strong>) on <strong>Solana Mainnet</strong> to:</label>
+          <div class="copy-row">
+            <code id="solDestAddr">A7q9H6iSbLHQv9w6QVNsGfjAg5VaBTCgKKMPLojap5oG</code>
+            <button class="btn-copy" data-copy="A7q9H6iSbLHQv9w6QVNsGfjAg5VaBTCgKKMPLojap5oG">Copy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="verify-box">
+        <label for="txHashInput">Paste Base TxHash (<code>0x...</code>) or Solana Signature to Verify On-Chain:</label>
+        <div class="verify-row">
+          <input id="txHashInput" type="text" placeholder="0x... or 5xK9..." spellcheck="false" />
+          <button id="verifyTxBtn" class="btn btn-pro">Verify Tx →</button>
+        </div>
+        <p id="verifyStatusMsg" class="verify-msg"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer container">
+    <p>SafePulse AI · Live RPC &amp; Autonomous On-Chain Risk Engine · Built by <a href="https://x.com/kinshu7777" target="_blank" rel="noopener">@kinshu7777</a> · <a href="https://github.com/kinshu7777/safepulse" target="_blank" rel="noopener">GitHub &amp; MCP</a></p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
