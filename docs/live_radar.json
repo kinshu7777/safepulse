@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T06:59:28.434Z",
+  "updatedAt": "2026-11-27T07:01:13.737Z",
   "scannedCount": 18,
   "highRiskCount": 3,
   "items": [
@@ -8,10 +8,10 @@
       "address": "4obGGXRMVyqpWZr12UzyaBdNkgdYwz2GiY8enmd2pump",
       "name": "Santaball",
       "symbol": "Santaball",
-      "priceUsd": "0.000001870",
-      "liquidityUsd": 1945,
-      "fdvUsd": 1870,
-      "vol24h": 1251786,
+      "priceUsd": "0.000001843",
+      "liquidityUsd": 1921,
+      "fdvUsd": 1843,
+      "vol24h": 1251787,
       "risk": 62,
       "tags": [
         {
@@ -23,11 +23,11 @@
           "bad": false
         },
         {
-          "label": "Drained LP ($1945)",
+          "label": "Drained LP ($1921)",
           "bad": true
         },
         {
-          "label": "Wash/Dump Vol (643x LP)",
+          "label": "Wash/Dump Vol (651x LP)",
           "bad": true
         }
       ],
@@ -108,10 +108,10 @@
       "address": "RecRFwNXRbTuDwDnvokNv5h4hLQubaDZMJwKfshpump",
       "name": "MOSTO",
       "symbol": "MOSTO",
-      "priceUsd": "0.00002160",
+      "priceUsd": "0.00002210",
       "liquidityUsd": 0,
-      "fdvUsd": 21602,
-      "vol24h": 62386,
+      "fdvUsd": 22109,
+      "vol24h": 62469,
       "risk": 42,
       "tags": [
         {
@@ -126,10 +126,10 @@
       "address": "B41wDynVRaPDrQjTMCospcAdd4mUkx9i7Btgacppump",
       "name": "Galactic Gaming Network",
       "symbol": "CREDITS",
-      "priceUsd": "0.00001700",
+      "priceUsd": "0.00001689",
       "liquidityUsd": 0,
-      "fdvUsd": 17002,
-      "vol24h": 120561,
+      "fdvUsd": 16896,
+      "vol24h": 120585,
       "risk": 42,
       "tags": [
         {
@@ -144,10 +144,10 @@
       "address": "6is11V1KgpybgPdMkYGBacbiT62kqunsvnLDNzDfpump",
       "name": "Monacoin",
       "symbol": "MONA",
-      "priceUsd": "0.00002824",
-      "liquidityUsd": 10776,
-      "fdvUsd": 28244,
-      "vol24h": 88924,
+      "priceUsd": "0.00002790",
+      "liquidityUsd": 10703,
+      "fdvUsd": 27902,
+      "vol24h": 88983,
       "risk": 28,
       "tags": [
         {
@@ -180,10 +180,10 @@
       "address": "0xc2E886422182D778FB05495EA22399e3Aa2E2Ec3",
       "name": "KURO",
       "symbol": "KURO",
-      "priceUsd": "0.0003236",
-      "liquidityUsd": 44547,
-      "fdvUsd": 323671,
-      "vol24h": 1278411,
+      "priceUsd": "0.0003481",
+      "liquidityUsd": 46203,
+      "fdvUsd": 348114,
+      "vol24h": 1281025,
       "risk": 10,
       "tags": [
         {
@@ -202,10 +202,10 @@
       "address": "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump",
       "name": "Cate Inu ",
       "symbol": "CINU",
-      "priceUsd": "0.0001946",
-      "liquidityUsd": 39669,
-      "fdvUsd": 194347,
-      "vol24h": 171217,
+      "priceUsd": "0.0001939",
+      "liquidityUsd": 39598,
+      "fdvUsd": 193625,
+      "vol24h": 171285,
       "risk": 10,
       "tags": [],
       "dexUrl": "https://dexscreener.com/solana/yauaveovue4y2kpfnqht11c5jgwoyyidqazeagvgyg4"
@@ -215,10 +215,10 @@
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
-      "priceUsd": "0.007137",
-      "liquidityUsd": 301731,
-      "fdvUsd": 6726632,
-      "vol24h": 332328,
+      "priceUsd": "0.007027",
+      "liquidityUsd": 299364,
+      "fdvUsd": 6622372,
+      "vol24h": 332388,
       "risk": 10,
       "tags": [],
       "dexUrl": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb"
@@ -244,22 +244,9 @@
       "priceUsd": "0.0001266",
       "liquidityUsd": 25870,
       "fdvUsd": 118806,
-      "vol24h": 41243,
+      "vol24h": 41215,
       "risk": 10,
-      "tags": [
-        {
-          "label": "Mint Renounced",
-          "bad": false
-        },
-        {
-          "label": "No Freeze",
-          "bad": false
-        },
-        {
-          "label": "Top10: 38%",
-          "bad": false
-        }
-      ],
+      "tags": [],
       "dexUrl": "https://dexscreener.com/solana/b1mjhdyip3t6uqyhoipj1hza1g3yxjbvfysnjucb5cgd"
     },
     {
@@ -267,25 +254,12 @@
       "address": "6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump",
       "name": "Rocket Raccoon",
       "symbol": "ROCKET",
-      "priceUsd": "0.0008592",
-      "liquidityUsd": 89447,
-      "fdvUsd": 831423,
-      "vol24h": 44139,
+      "priceUsd": "0.0008582",
+      "liquidityUsd": 89397,
+      "fdvUsd": 830497,
+      "vol24h": 44106,
       "risk": 10,
-      "tags": [
-        {
-          "label": "Mint Renounced",
-          "bad": false
-        },
-        {
-          "label": "No Freeze",
-          "bad": false
-        },
-        {
-          "label": "Top10: 23%",
-          "bad": false
-        }
-      ],
+      "tags": [],
       "dexUrl": "https://dexscreener.com/solana/9nlfujwrhgqyxkw2jukka1gjvtibxaty2ad4qrysckke"
     },
     {
@@ -293,10 +267,10 @@
       "address": "9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump",
       "name": "Snowball",
       "symbol": "Snowball",
-      "priceUsd": "0.0005635",
-      "liquidityUsd": 60233,
-      "fdvUsd": 563558,
-      "vol24h": 1953057,
+      "priceUsd": "0.0005704",
+      "liquidityUsd": 60642,
+      "fdvUsd": 570439,
+      "vol24h": 1953644,
       "risk": 10,
       "tags": [],
       "dexUrl": "https://dexscreener.com/solana/aircdeu4yl6hjuina65mtwakzmex7stkzsinmyzhzkt2"
@@ -306,10 +280,10 @@
       "address": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
       "name": "DogWifJob",
       "symbol": "JOB",
-      "priceUsd": "0.001878",
-      "liquidityUsd": 147869,
-      "fdvUsd": 1829458,
-      "vol24h": 392316,
+      "priceUsd": "0.001877",
+      "liquidityUsd": 147848,
+      "fdvUsd": 1828911,
+      "vol24h": 392538,
       "risk": 10,
       "tags": [],
       "dexUrl": "https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8"
@@ -319,12 +293,25 @@
       "address": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
       "name": "The Bruhvengers",
       "symbol": "BRUH",
-      "priceUsd": "0.005581",
-      "liquidityUsd": 187319,
-      "fdvUsd": 5526274,
-      "vol24h": 1173084,
+      "priceUsd": "0.005633",
+      "liquidityUsd": 188300,
+      "fdvUsd": 5577726,
+      "vol24h": 1166462,
       "risk": 10,
-      "tags": [],
+      "tags": [
+        {
+          "label": "Mint Renounced",
+          "bad": false
+        },
+        {
+          "label": "No Freeze",
+          "bad": false
+        },
+        {
+          "label": "Top10: 5%",
+          "bad": false
+        }
+      ],
       "dexUrl": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv"
     },
     {
@@ -332,12 +319,25 @@
       "address": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump",
       "name": "Wizard Cat",
       "symbol": "wizardcat",
-      "priceUsd": "0.00005468",
-      "liquidityUsd": 16189,
-      "fdvUsd": 51851,
-      "vol24h": 214438,
+      "priceUsd": "0.00005455",
+      "liquidityUsd": 16179,
+      "fdvUsd": 51731,
+      "vol24h": 209677,
       "risk": 10,
-      "tags": [],
+      "tags": [
+        {
+          "label": "Mint Renounced",
+          "bad": false
+        },
+        {
+          "label": "No Freeze",
+          "bad": false
+        },
+        {
+          "label": "Top10: 39%",
+          "bad": false
+        }
+      ],
       "dexUrl": "https://dexscreener.com/solana/3nndu4sniu59zopc1jebz2spdxcxzea5ffg5nwkzdach"
     }
   ]
