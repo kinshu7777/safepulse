@@ -1,21 +1,55 @@
 {
-  "updatedAt": "2026-12-25T14:23:49.735Z",
+  "updatedAt": "2026-12-25T19:58:28.029Z",
   "scannedCount": 17,
-  "highRiskCount": 0,
+  "highRiskCount": 2,
   "items": [
+    {
+      "chain": "solana",
+      "address": "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump",
+      "name": "CatMas",
+      "symbol": "CATMAS",
+      "priceUsd": "0.000001373",
+      "liquidityUsd": 1591,
+      "fdvUsd": 1374,
+      "vol24h": 887209,
+      "risk": 62,
+      "tags": [
+        {
+          "label": "Drained LP ($1591)",
+          "bad": true
+        },
+        {
+          "label": "Wash/Dump Vol (557x LP)",
+          "bad": true
+        }
+      ],
+      "dexUrl": "https://dexscreener.com/solana/hvtbbrmpnchrebgpskbwdcprx3m5dfadu9cgmftdg8ds"
+    },
     {
       "chain": "solana",
       "address": "Hysvqx9RJWZgVBf8BEgWgdjTnsKYBHQX6BNhU9DWpump",
       "name": "Depressed Cat",
       "symbol": "RNWP",
-      "priceUsd": "0.000002201",
-      "liquidityUsd": 2011,
-      "fdvUsd": 2197,
-      "vol24h": 29396,
-      "risk": 42,
+      "priceUsd": "0.000002333",
+      "liquidityUsd": 2094,
+      "fdvUsd": 2330,
+      "vol24h": 29659,
+      "risk": 62,
       "tags": [
         {
-          "label": "Drained LP ($2011)",
+          "label": "Mint Renounced",
+          "bad": false
+        },
+        {
+          "label": "No Freeze",
+          "bad": false
+        },
+        {
+          "label": "Top10: 97%",
+          "bad": true
+        },
+        {
+          "label": "Drained LP ($2094)",
           "bad": true
         }
       ],
@@ -23,13 +57,31 @@
     },
     {
       "chain": "solana",
+      "address": "FKMp8PWNTnRYMGEqGgt6cp3pFS5WV8KWxCKzB3pppump",
+      "name": "ZCASH CAT",
+      "symbol": "ZCASHCAT",
+      "priceUsd": "0.00001554",
+      "liquidityUsd": 0,
+      "fdvUsd": 15545,
+      "vol24h": 30065,
+      "risk": 42,
+      "tags": [
+        {
+          "label": "Drained LP ($0)",
+          "bad": true
+        }
+      ],
+      "dexUrl": "https://dexscreener.com/solana/gcwclb2tfbgjnujldxkrkgbcuwe35sgzoiaudzdwxdpw"
+    },
+    {
+      "chain": "solana",
       "address": "2PVTnp21Ck73jqgUZVPWQpk2VoXQNhukteFzCoU2kz2E",
       "name": "Solana Gospel",
       "symbol": "GOSPEL",
-      "priceUsd": "0.000002791",
+      "priceUsd": "0.000001865",
       "liquidityUsd": 0,
-      "fdvUsd": 2791,
-      "vol24h": 6405,
+      "fdvUsd": 1865,
+      "vol24h": 6982,
       "risk": 42,
       "tags": [
         {
@@ -41,79 +93,13 @@
     },
     {
       "chain": "solana",
-      "address": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH",
-      "name": "Buster",
-      "symbol": "BSTR",
-      "priceUsd": null,
-      "liquidityUsd": 0,
-      "fdvUsd": 0,
-      "vol24h": 0,
-      "risk": 42,
-      "tags": [
-        {
-          "label": "Drained LP ($0)",
-          "bad": true
-        }
-      ],
-      "dexUrl": "https://dexscreener.com/solana/7hczuwh3pfyujwi4oivx3sj6anjbc2wxlrj2bmvmhrm1"
-    },
-    {
-      "chain": "solana",
-      "address": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
-      "name": "Ultron",
-      "symbol": "Ultron",
-      "priceUsd": "0.00006066",
-      "liquidityUsd": 16944,
-      "fdvUsd": 60661,
-      "vol24h": 679891,
-      "risk": 30,
-      "tags": [
-        {
-          "label": "Wash/Dump Vol (40x LP)",
-          "bad": true
-        }
-      ],
-      "dexUrl": "https://dexscreener.com/solana/7mzxhgg1t8ecfkzkezk2ydktmmqbeukedx1gjuyzcfrj"
-    },
-    {
-      "chain": "solana",
-      "address": "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump",
-      "name": "JESUS 1225",
-      "symbol": "JESUS",
-      "priceUsd": "0.00004903",
-      "liquidityUsd": 14094,
-      "fdvUsd": 48980,
-      "vol24h": 329085,
-      "risk": 28,
-      "tags": [
-        {
-          "label": "Mint Renounced",
-          "bad": false
-        },
-        {
-          "label": "No Freeze",
-          "bad": false
-        },
-        {
-          "label": "Top10: 31%",
-          "bad": false
-        },
-        {
-          "label": "Thin LP <$15K",
-          "bad": true
-        }
-      ],
-      "dexUrl": "https://dexscreener.com/solana/6rnug2pzfr5qha5juzxbqln5m2mdfkhdjlcdnrpgfkn"
-    },
-    {
-      "chain": "solana",
       "address": "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump",
       "name": "Brain Blox",
       "symbol": "BBLX",
-      "priceUsd": "0.00001415",
-      "liquidityUsd": 6793,
-      "fdvUsd": 13700,
-      "vol24h": 27487,
+      "priceUsd": "0.00004566",
+      "liquidityUsd": 13068,
+      "fdvUsd": 44208,
+      "vol24h": 69605,
       "risk": 28,
       "tags": [
         {
@@ -125,13 +111,13 @@
     },
     {
       "chain": "solana",
-      "address": "6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump",
-      "name": "The Living Archive",
-      "symbol": "STAMPED",
-      "priceUsd": "0.00002461",
-      "liquidityUsd": 9321,
-      "fdvUsd": 24370,
-      "vol24h": 70998,
+      "address": "GARmxDnHDXWZKuxsth5Ma8Uy7mSnjut7JHjn4bBApump",
+      "name": "2027 coin",
+      "symbol": "2027",
+      "priceUsd": "0.00002093",
+      "liquidityUsd": 8534,
+      "fdvUsd": 20863,
+      "vol24h": 123013,
       "risk": 28,
       "tags": [
         {
@@ -139,17 +125,17 @@
           "bad": true
         }
       ],
-      "dexUrl": "https://dexscreener.com/solana/arsc2jvswqhehvtbldexiujijmtr7uqkdhwgwvi5hsjc"
+      "dexUrl": "https://dexscreener.com/solana/3vj95qwdf567xq9qxendxrq28dnjbuxbzggztgr57znu"
     },
     {
       "chain": "solana",
-      "address": "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa",
-      "name": "WHOOPZEE!",
-      "symbol": "WHOOPZEE",
-      "priceUsd": "0.00003491",
-      "liquidityUsd": 13129,
-      "fdvUsd": 25675,
-      "vol24h": 7441,
+      "address": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump",
+      "name": "Wizard Cat",
+      "symbol": "wizardcat",
+      "priceUsd": "0.00002722",
+      "liquidityUsd": 10920,
+      "fdvUsd": 25814,
+      "vol24h": 16869,
       "risk": 28,
       "tags": [
         {
@@ -157,17 +143,17 @@
           "bad": true
         }
       ],
-      "dexUrl": "https://dexscreener.com/solana/izn84h8fcyts1aif8ujujfzkfcbnm68zy62tkrqunka"
+      "dexUrl": "https://dexscreener.com/solana/3nndu4sniu59zopc1jebz2spdxcxzea5ffg5nwkzdach"
     },
     {
       "chain": "solana",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
       "name": "ZOGE",
       "symbol": "ZOGE",
-      "priceUsd": "0.001593",
-      "liquidityUsd": 87759,
-      "fdvUsd": 1593814,
-      "vol24h": 191777,
+      "priceUsd": "0.001607",
+      "liquidityUsd": 87522,
+      "fdvUsd": 1607375,
+      "vol24h": 153754,
       "risk": 22,
       "tags": [
         {
@@ -191,26 +177,52 @@
     },
     {
       "chain": "solana",
-      "address": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo",
-      "name": "Kekius Maximus",
-      "symbol": "KEKIUS",
-      "priceUsd": "0.0001093",
-      "liquidityUsd": 22425,
-      "fdvUsd": 109301,
-      "vol24h": 391471,
+      "address": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump",
+      "name": "Help Somebody",
+      "symbol": "wobbles",
+      "priceUsd": "0.0001728",
+      "liquidityUsd": 27254,
+      "fdvUsd": 172887,
+      "vol24h": 606923,
+      "risk": 10,
+      "tags": [
+        {
+          "label": "Mint Renounced",
+          "bad": false
+        },
+        {
+          "label": "No Freeze",
+          "bad": false
+        },
+        {
+          "label": "Top10: 27%",
+          "bad": false
+        }
+      ],
+      "dexUrl": "https://dexscreener.com/solana/8aqgnc6kwfnbgtg4fsgrrwl5uitkeboc4ahkbvvyzuyr"
+    },
+    {
+      "chain": "solana",
+      "address": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+      "name": "ZecTerminal",
+      "symbol": "ZECT",
+      "priceUsd": "0.0002181",
+      "liquidityUsd": 45847,
+      "fdvUsd": 216567,
+      "vol24h": 1098558,
       "risk": 10,
       "tags": [],
-      "dexUrl": "https://dexscreener.com/solana/d82cfwxyfnnsmwmpnamtxm6t2uw3ngx7n4zx9of3m3nf"
+      "dexUrl": "https://dexscreener.com/solana/bd78xdvytnxagbcyttgisnmy6pmz5kdmtuzvdlqib5mf"
     },
     {
       "chain": "solana",
       "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
       "name": "So Did Jesus",
       "symbol": "Jesus",
-      "priceUsd": "0.0001413",
-      "liquidityUsd": 35509,
-      "fdvUsd": 141249,
-      "vol24h": 151258,
+      "priceUsd": "0.00009716",
+      "liquidityUsd": 29172,
+      "fdvUsd": 97065,
+      "vol24h": 136814,
       "risk": 10,
       "tags": [],
       "dexUrl": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby"
@@ -220,10 +232,10 @@
       "address": "0x8b3854249054221eF6C6Bd5b99086B3d135CFFFf",
       "name": "XMF",
       "symbol": "XMF",
-      "priceUsd": "0.000000008455",
-      "liquidityUsd": 30798,
-      "fdvUsd": 46210,
-      "vol24h": 14324,
+      "priceUsd": "0.000000003730",
+      "liquidityUsd": 15706,
+      "fdvUsd": 16272,
+      "vol24h": 24515,
       "risk": 10,
       "tags": [
         {
@@ -239,26 +251,39 @@
     },
     {
       "chain": "solana",
-      "address": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
-      "name": "ZecTerminal",
-      "symbol": "ZECT",
-      "priceUsd": "0.0003904",
-      "liquidityUsd": 61921,
-      "fdvUsd": 387530,
-      "vol24h": 1274647,
+      "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "name": "three.ws",
+      "symbol": "three",
+      "priceUsd": "0.0006517",
+      "liquidityUsd": 141143,
+      "fdvUsd": 651526,
+      "vol24h": 120529,
       "risk": 10,
-      "tags": [],
-      "dexUrl": "https://dexscreener.com/solana/bd78xdvytnxagbcyttgisnmy6pmz5kdmtuzvdlqib5mf"
+      "tags": [
+        {
+          "label": "Mint Renounced",
+          "bad": false
+        },
+        {
+          "label": "No Freeze",
+          "bad": false
+        },
+        {
+          "label": "Top10: 26%",
+          "bad": false
+        }
+      ],
+      "dexUrl": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z"
     },
     {
       "chain": "solana",
       "address": "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump",
       "name": "Imagine Game Studio",
       "symbol": "Imagine",
-      "priceUsd": "0.0009000",
-      "liquidityUsd": 86515,
-      "fdvUsd": 853102,
-      "vol24h": 665634,
+      "priceUsd": "0.0009464",
+      "liquidityUsd": 88319,
+      "fdvUsd": 897106,
+      "vol24h": 586980,
       "risk": 10,
       "tags": [],
       "dexUrl": "https://dexscreener.com/solana/4uuzpgttnksnd8cwad3wxsxpcppxckvoywykhldfmon1"
@@ -268,10 +293,10 @@
       "address": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
       "name": "Alpie",
       "symbol": "PIE",
-      "priceUsd": "1.29",
-      "liquidityUsd": 84211,
-      "fdvUsd": 614262,
-      "vol24h": 72331,
+      "priceUsd": "1.60",
+      "liquidityUsd": 93725,
+      "fdvUsd": 760897,
+      "vol24h": 83032,
       "risk": 10,
       "tags": [],
       "dexUrl": "https://dexscreener.com/solana/h1hkfyy8ga3oybkxk4htiezfpbsdh8ot5bsbrjjqj79v"
@@ -281,10 +306,10 @@
       "address": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech",
       "name": "tech.fun",
       "symbol": "TECH",
-      "priceUsd": "0.0003998",
-      "liquidityUsd": 47626,
-      "fdvUsd": 365219,
-      "vol24h": 52162,
+      "priceUsd": "0.0004467",
+      "liquidityUsd": 50236,
+      "fdvUsd": 407974,
+      "vol24h": 46598,
       "risk": 10,
       "tags": [],
       "dexUrl": "https://dexscreener.com/solana/efsvdjs2prngc3scwzz7qfxzghb6ecwat4bw8rik7kue"
@@ -294,10 +319,10 @@
       "address": "E28eQFoCPndfLUPnxYgEWHhbnEVqSpyNPgAacoAEpump",
       "name": "inu",
       "symbol": "inu",
-      "priceUsd": "0.00004683",
-      "liquidityUsd": 18114,
-      "fdvUsd": 45503,
-      "vol24h": 2123,
+      "priceUsd": "0.00004920",
+      "liquidityUsd": 18483,
+      "fdvUsd": 47799,
+      "vol24h": 2429,
       "risk": 10,
       "tags": [],
       "dexUrl": "https://dexscreener.com/solana/fvc7eaasg9a5byz2y3nuemmjvfq2brwxopjjoca1g593"
